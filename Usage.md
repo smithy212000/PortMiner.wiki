@@ -18,7 +18,7 @@ Once you have the two things above, you can follow these step by step instructio
 5. Have fun using PortMiner!
 
 ### Using PortMinerPlugin
-Simply [download the plugin](https://github.com/smithy212000/smithy212000.github.io/raw/master/PortMinerPlugin.jar) and place it in the plugins folder of your Bukkit/Spigot 1.11+ server. PortMinerPlugin will automatically run when you start the server and open the ports for you, making the server public. /pmp is the only command which will tell you PortMinerPlugin's version.
+Simply [download the plugin](https://www.spigotmc.org/resources/portminerplugin.37985/) and place it in the plugins folder of your Bukkit/Spigot 1.11+ server. PortMinerPlugin will automatically run when you start the server and open the ports for you, making the server public. /pmp is the only command which will tell you PortMinerPlugin's version.
 
 ## Any other server
 Create a directory and download [PortMiner](https://github.com/smithy212000/PortMiner). Extract the ZIP file to the directory you created. Edit the file portminer.properties and change `run-server=true` to `run-server=false`. This runs PortMiner without running a Minecraft server. Also specify `port` and `run-server-false-protocol` to match the port and protocol of the server you wish to run.
