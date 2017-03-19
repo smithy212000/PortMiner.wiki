@@ -1,4 +1,4 @@
-# Basic Usage
+# How to use PortMiner
 
 **NOTE: If you are running a Spigot/Bukkit 1.11+ server, you can use the plugin instead. The plugin works on all operating systems and is a simple drag-and-drop install into your plugins folder of your server.**
 
