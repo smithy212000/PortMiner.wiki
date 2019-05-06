@@ -19,5 +19,8 @@ Some of the default values may not match your PortMiner configuration, this is b
 | server-jar | minecraft_server.jar | The location of the jarfile PortMiner will run. This will likely be different from the default as PortMiner may ask you to set it on startup.
 | run-server | true | Tells PortMiner to run the Minecraft server. Set this to false if you want PortMiner to just open the ports to run another server (eg. Gmod)
 | run-server-false-protocol | TCP | What protocol should be opened on the port. You only need to set this if run-server is false and you are running a server other than Minecraft.
+| plugin-support | false | If set to true, PortMiner will open a second port specified with plugin-port. This is useful for plugins such as Dynmap.
+| plugin-port | 8080 | If using plugin-support, set this to the port the plugin requires to be opened.
+| plugin-protocol | TCP | If using plugin-support, set this to the port the plugin requires, which is most likely TCP.
 | safe-close | true | Avoid changing this, tells PortMiner if when last ran, it safely closed.
 | config-version | 1.1 | Manually changing this could cause PortMiner to delete your configuration. Best to leave it.
